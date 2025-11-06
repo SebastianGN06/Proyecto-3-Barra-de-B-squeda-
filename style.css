@@ -1,0 +1,51 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #202020, #4a148c);
+  color: white;
+  text-align: center;
+  padding: 50px;
+}
+
+header h1 {
+  font-size: 2em;
+}
+
+.firma {
+  color: #ffb300;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  width: 60%;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #ffb300;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ffc400;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 10px;
+  width: 50%;
+}
